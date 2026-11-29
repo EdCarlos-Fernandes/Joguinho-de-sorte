@@ -1,17 +1,23 @@
-# Joguinho-de-sorte
+# Joguinho da sorte
 
-Utilizando APENAS JavaScript
+Jogo para dois jogadores feito só com JavaScript, usando as caixas de diálogo do navegador.
 
-Ao abrir o joguinho, um "alert" irá aparecer perdindo um número qualquer para o primeiro player
-Logo após outro "alert" irá aparecer perdindo mais um número qualquer para o segundo player
+**Teste online:** [devfernandes.com.br/projetos/joguinhoDeSorte/](https://devfernandes.com.br/projetos/joguinhoDeSorte/)
 
-Uma moeda de sorte será lançada
+![Tela do projeto](docs/tela.png)
 
-Caso dê CARA quem digitou o menor número irá ganhar
-Caso dê COROA quem digitou o maior número irá ganhar
+## Funcionalidades
 
-No fim irá aparecer uma mensagem informando qual valor a moeda deu e também quem foi o vencedor
+- Cada jogador digita um número.
+- Uma moeda é lançada: se der **cara**, ganha quem digitou o menor número; se der **coroa**, ganha o maior.
+- No fim aparece o lado da moeda e o vencedor.
 
+## Tecnologias
 
+JavaScript (com `prompt` e `alert`), HTML e CSS.
 
-![Badge Finalizado](https://img.shields.io/static/v1?label=STATUS&message=Finalizado&color=GREEN&style=for-the-badge)
+## Como rodar
+
+Não precisa instalar nada: baixe o repositório e abra o `index.html` no navegador.
+
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
